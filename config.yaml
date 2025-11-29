@@ -1,0 +1,31 @@
+# Semantic Interlinker Configuration
+
+# Transformer Model Settings
+default_model: "semantic_clustering"  # Options: semantic_clustering, multilingual, performance, default
+
+# Analysis Settings
+min_similarity: 0.4  # Minimum similarity score (0-1) for clustering
+min_cluster_size: 2  # Minimum number of pages in a cluster
+batch_size: 256      # Batch size for encoding
+
+# Scraping Settings
+concurrent_requests: 100
+concurrent_requests_per_domain: 10
+depth_limit: 1
+robotstxt_obey: false
+request_timeout: 30
+
+# Filtering (leave empty for no filtering)
+source_filter: ""       # Filter source URLs
+destination_filter: ""  # Filter destination URLs
+
+# Export Settings
+export_formats:
+  - excel
+  - json
+
+max_results_visualization: 100
+
+# Logging
+log_level: "INFO"  # Options: DEBUG, INFO, WARNING, ERROR
+log_file: null     # Set to a filename to enable file logging
