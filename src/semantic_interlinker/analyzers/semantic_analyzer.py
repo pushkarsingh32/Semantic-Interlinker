@@ -82,8 +82,7 @@ class SemanticAnalyzer:
             clusters = util.community_detection(
                 embeddings,
                 min_community_size=min_cluster_size,
-                threshold=0.0,
-                init_max_size=len(embeddings)
+                threshold=0.0
             )
 
             # Process clusters
